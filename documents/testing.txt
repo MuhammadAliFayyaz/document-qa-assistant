@@ -1,0 +1,5 @@
+Test logs are retained for 30 days. They are automatically removed after the retention period.
+
+Every bug report must include reproduction steps, the expected result, the actual result and the test environment.
+
+A critical bug blocks release until the fix has passed regression testing and the QA lead approves it.

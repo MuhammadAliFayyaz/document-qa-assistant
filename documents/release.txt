@@ -1,0 +1,3 @@
+The release checklist requires passing smoke tests and an approved rollback plan before deployment.
+
+If deployment fails, the release engineer restores the previous stable version and records the incident.
